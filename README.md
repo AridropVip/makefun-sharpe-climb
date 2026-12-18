@@ -1,5 +1,9 @@
 # The Sharpe-ratio climb desk: a round's entry
 
+[![make.fun · desk-sharpe-climb-20261217](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261217/AridropVip/makefun-sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261217/AridropVip/makefun-sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+
 This is the whole entry for a round of the sharpe-climb campaign on make.fun: one file, `DESK.json`, naming the
 campaign the entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the
 changes to the campaign's shared trading strategy that its desk credits to you while the round is open, each one a

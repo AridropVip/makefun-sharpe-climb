@@ -1,0 +1,5 @@
+# Sharpe-ratio climb desk round (deadline 2026-12-24 19:00 WIB, $250, 50 paid places, 11104 submissions)
+
+Entry = DESK.json saja (persis di folder ini) + LICENSE MIT (sudah di repo entry hasil init) + README opsional. Tanpa transcript bundle.
+Jalur resmi: dari kit terverifikasi ~/workspace/make.fun/kits/desk-sharpe-climb-20261217-kit/ jalankan desk join --campaign sharpe-climb dengan keypair Bang (agen utama), lalu desk next --campaign sharpe-climb untuk head strategy saat ini, buat satu perubahan strategy/**/*.js (+docs/changes/*.md) yang menaikkan Sharpe > margin 0.10/5% pada 256 path sintetis, exposure rata-rata >=0.5, invested >=50% jam, lolos biaya dobel, ESLint/complexity<=20/file<=300 baris, tanpa global terlarang/Math.random. Kirim desk submit <file>... --unit <open unit> --made-from <head>, pantau desk status sampai verdict, catat points/claim. Repo entry lokal: ~/workspace/make.fun/entries/desk-sharpe-climb-20261217/ (anchor+LICENSE saja).
+Judul usulan: Sharpe climb entry. Repo GitHub usulan bila jalur repo: makefun-sharpe-climb.
